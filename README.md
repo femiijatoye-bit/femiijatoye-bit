@@ -55,6 +55,7 @@ Azure-hosted Windows Server 2022 environment with AD DS, DNS, and a domain-joine
 ## Certification & Current Development
 
 - **CompTIA Security+** — certified.
+- **Scrum.org PSM I** — certified.
 - Continuing to develop Microsoft 365 / Intune support, Azure administration, PowerShell automation, and structured troubleshooting skills.
 
 ## Contact
