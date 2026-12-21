@@ -1,7 +1,13 @@
 # Femi Ijatoye
 **IT Project Coordination | IT Service Delivery | Technical Support | PSM I | CompTIA Security+**
 
-I bring professional technical support experience from the **Apple Support program through Transcom**, complemented by hands-on Microsoft administration, endpoint, cloud, and security labs. My focus is practical troubleshooting, user support, and clear technical documentation.
+I'm a technology and service delivery professional with 5+ years of combined experience in operational coordination, resource scheduling, technical support and incident management.
+
+My professional background includes technical escalations and engineering collaboration through the Apple Support program at Transcom, alongside field service coordination and resource management at RG Henderson.
+
+This portfolio showcases my hands-on experience with Microsoft enterprise technologies, infrastructure administration, cybersecurity investigations, automation and Agile project delivery through independent projects and simulations.
+
+I hold Professional Scrum Master I (PSM I) and CompTIA Security+ certifications.
 
 ## Core Technologies
 
