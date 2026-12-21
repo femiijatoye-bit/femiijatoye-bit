@@ -15,9 +15,11 @@ Skills developed through professional support work and hands-on projects:
 
 | Area | Technologies & skills |
 | --- | --- |
-| IT Support & Endpoint | Windows 11, Windows Server, macOS, iOS, remote support, troubleshooting |
+| Project Coordination | Jira, Agile, Scrum, Kanban, Sprint Planning, Backlog Management |
+| IT Service Delivery | Incident Management, SLA Monitoring, Escalation Management, osTicket |
 | Microsoft & Identity | Microsoft 365, Entra ID, Intune, Active Directory, Group Policy |
-| Cloud & Networking | Azure, DNS, TCP/IP, Wireshark |
+| Endpoint Support | Windows 11, macOS, iOS, Linux |
+| Cloud, Infrastructure & Networking | Azure, Windows Server 2022, DNS, DHCP, TCP/IP, VPN, Wireshark |
 | Automation | PowerShell, Microsoft Graph, Python |
 | Security & Monitoring | Microsoft Defender, Microsoft Sentinel, Splunk, KQL |
 
