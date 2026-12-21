@@ -1,5 +1,5 @@
 # Femi Ijatoye
-**IT Support / Service Desk / L1–L2 Support · CompTIA Security+ Certified**
+**IT Project Coordination | IT Service Delivery | Technical Support | PSM I | CompTIA Security+**
 
 I bring professional technical support experience from the **Apple Support program through Transcom**, complemented by hands-on Microsoft administration, endpoint, cloud, and security labs. My focus is practical troubleshooting, user support, and clear technical documentation.
 
